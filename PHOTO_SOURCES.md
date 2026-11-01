@@ -1,0 +1,33 @@
+# Photo sources (Lost Trail + Thelma)
+Copied from macko64x/Macko images/ on 11/01/2026. Resized to <=1440px, cropped to Instagram's 4:5–1.91:1 range, EXIF/GPS stripped. People-free shots only; photos with guests or skiers are held until image rights and consent are confirmed.
+
+- lost-trail/lt-01.jpg <- CAMPFIRE-RANCH-LOST-TRAIL-LODGE-1.jpg (1440, 961) 290KB
+- lost-trail/lt-02.jpg <- CAMPFIRE-RANCH-LOST-TRAIL-LODGE-11.jpg (1440, 961) 404KB
+- lost-trail/lt-03.jpg <- CAMPFIRE-RANCH-LOST-TRAIL-LODGE-13.jpg (1440, 961) 372KB
+- lost-trail/lt-04.jpg <- CAMPFIRE-RANCH-LOST-TRAIL-LODGE-19.jpg (1440, 961) 329KB
+- lost-trail/lt-05.jpg <- CAMPFIRE-RANCH-LOST-TRAIL-LODGE-24.jpg (1152, 1440) 425KB
+- lost-trail/lt-06.jpg <- CAMPFIRE-RANCH-LOST-TRAIL-LODGE-25.jpg (1440, 961) 435KB
+- lost-trail/lt-07.jpg <- CAMPFIRE-RANCH-LOST-TRAIL-LODGE-27.jpg (1440, 960) 336KB
+- lost-trail/lt-08.jpg <- CAMPFIRE-RANCH-LOST-TRAIL-LODGE-28.jpg (1440, 961) 308KB
+- lost-trail/lt-09.jpg <- CAMPFIRE-RANCH-LOST-TRAIL-LODGE-29.jpg (1440, 961) 287KB
+- lost-trail/lt-10.jpg <- CAMPFIRE-RANCH-LOST-TRAIL-LODGE-30.jpg (1440, 960) 258KB
+- lost-trail/lt-11.jpg <- CAMPFIRE-RANCH-LOST-TRAIL-LODGE-31.jpg (1440, 960) 296KB
+- lost-trail/lt-12.jpg <- CAMPFIRE-RANCH-LOST-TRAIL-LODGE-33.jpg (1440, 960) 254KB
+- lost-trail/lt-13.jpg <- CAMPFIRE-RANCH-LOST-TRAIL-LODGE-4.jpg (1440, 961) 436KB
+- lost-trail/lt-14.jpg <- CAMPFIRE-RANCH-LOST-TRAIL-LODGE-5.jpg (1152, 1440) 557KB
+- lost-trail/lt-15.jpg <- CAMPFIRE-RANCH-LOST-TRAIL-LODGE-9.jpg (1440, 961) 410KB
+- thelma/thelma-01.jpg <- DJI_20230925185307_0094_D.jpg (1440, 960) 396KB
+- thelma/thelma-02.jpg <- DJI_20230925193243_0116_D-Enhanced-NR.jpg (1152, 1440) 255KB
+- thelma/thelma-03.jpg <- Thelma Hut 13.jpg (1440, 940) 256KB
+- thelma/thelma-04.jpg <- Thelma Hut 15.jpg (1440, 944) 182KB
+- thelma/thelma-05.jpg <- Thelma Hut 16.jpg (1440, 890) 237KB
+- thelma/thelma-06.jpg <- Thelma Hut 20.jpg (1365, 1440) 412KB
+- thelma/thelma-07.jpg <- Thelma Hut 23.jpg (1440, 1313) 385KB
+- thelma/thelma-08.jpg <- Thelma Hut 27.jpg (1152, 1440) 278KB
+- thelma/thelma-09.jpg <- Thelma Hut 28.jpg (1440, 946) 254KB
+- thelma/thelma-10.jpg <- Thelma Winter 01.jpg (1440, 965) 279KB
+- thelma/thelma-11.jpg <- Thelma Winter 03.jpg (1440, 957) 269KB
+- thelma/thelma-12.jpg <- Thelma Winter 05.jpg (1440, 919) 255KB
+- thelma/thelma-13.jpg <- Thelma Winter 11.jpg (1440, 809) 326KB
+- thelma/thelma-14.jpg <- _DSC7891.jpg (1440, 960) 420KB
+- thelma/thelma-15.jpg <- _DSC7896.jpg (1440, 960) 401KB
